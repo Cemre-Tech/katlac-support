@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katlaç · Destek</title>
+<meta name="description" content="Katlaç: Kâğıdın Hafızası için destek sayfası.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --desk: #E7E1D5; --paper: #F4EFE4; --ink: #1D2230; --muted: #5F5E5A; --mat: #1B2942; --red: #C2412A; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--desk); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 64px; }
+  header { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+  header img { width: 72px; height: 72px; border-radius: 16px; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; line-height: 1.15; }
+  h1 { font-size: 34px; margin: 0; }
+  h1 em { font-style: italic; }
+  .tag { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .12em; color: var(--muted); }
+  h2 { font-size: 24px; margin: 36px 0 8px; }
+  .card { background: var(--paper); border-radius: 14px; padding: 18px 20px; margin: 14px 0; box-shadow: 0 1px 0 rgba(84,66,40,.18); }
+  .card p { margin: 6px 0 0; }
+  .card strong { display: block; }
+  a { color: var(--mat); text-underline-offset: 3px; }
+  .cta { display: inline-block; margin-top: 8px; background: var(--mat); color: var(--paper); padding: 12px 18px; border-radius: 12px; text-decoration: none; font-weight: 600; }
+  footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Katlaç simgesi">
+    <div>
+      <h1>Katlaç · Kâğıdın <em>Hafızası</em></h1>
+      <div class="tag">DESTEK</div>
+    </div>
+  </header>
+
+  <p>Katlaç bir kâğıt katlama bulmacası. Kâğıdı katlarsın, katlanmış kâğıdı delersin, sonra kâğıdı açarsın. Açılan deliklerin hedef karttaki desenle tam olarak örtüşmesi gerekir.</p>
+
+  <h2>Nasıl oynanır</h2>
+  <ul>
+    <li>Kâğıdın bir kenarından tutup sürükle; kâğıt o çizgiden katlanır.</li>
+    <li><strong>Del</strong>'e bas, delmek istediğin kareye dokun ve onayla. Delgeç bütün katlardan geçer.</li>
+    <li>Bazı bölümlerde birden fazla delme hakkın var. Delip katlamaya devam edebilirsin.</li>
+    <li><strong>Kâğıdı aç</strong> ile sonucu gör. İstersen adım adım açabilirsin.</li>
+    <li>Takıldığında soru işareti düğmesi bir ipucu verir.</li>
+  </ul>
+
+  <h2>Sık sorulanlar</h2>
+  <div class="card">
+    <strong>İlerlemem nerede saklanıyor?</strong>
+    <p>Yalnızca telefonunda. Hesap yok, sunucuya bir şey gönderilmez. Uygulamayı silersen ilerlemen de silinir.</p>
+  </div>
+  <div class="card">
+    <strong>İnternet gerekiyor mu?</strong>
+    <p>Hayır. Oyun tamamen çevrimdışı çalışır.</p>
+  </div>
+  <div class="card">
+    <strong>Reklam ya da uygulama içi satın alma var mı?</strong>
+    <p>Yok.</p>
+  </div>
+  <div class="card">
+    <strong>Bir bölüme geri dönebilir miyim?</strong>
+    <p>Evet. Sağ üstteki bölümler düğmesinden bitirdiğin her bölümü yeniden açabilirsin.</p>
+  </div>
+
+  <h2>Bize ulaş</h2>
+  <p>Bir hata bulduysan ya da önerin varsa GitHub üzerinden yaz. Hangi bölümde olduğunu ve telefon modelini eklersen daha hızlı bakabiliriz.</p>
+  <a class="cta" href="https://github.com/Cemre-Tech/katlac-support/issues/new">Mesaj gönder</a>
+
+  <h2 lang="en">In English</h2>
+  <p lang="en">Katlaç is an offline paper-folding puzzle. It has no ads, no in-app purchases and no account, and it collects no data. To report a problem, <a href="https://github.com/Cemre-Tech/katlac-support/issues/new">open an issue on GitHub</a>.</p>
+
+  <footer>
+    <a href="privacy.html">Gizlilik politikası</a> · © 2026 Cemre-Tech
+  </footer>
+</main>
+</body>
+</html>

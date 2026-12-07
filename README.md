@@ -1,6 +1,6 @@
 # Katlaç destek
 
-Katlaç: Kâğıdın Hafızası için destek ve gizlilik sayfaları.
+Katlaç için destek ve gizlilik sayfaları.
 
 - Destek: https://cemre-tech.github.io/katlac-support/
 - Gizlilik: https://cemre-tech.github.io/katlac-support/privacy.html

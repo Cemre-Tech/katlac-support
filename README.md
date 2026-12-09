@@ -1,6 +1,6 @@
-# Katlaç destek
+# Katlac destek
 
-Katlaç için destek ve gizlilik sayfaları.
+Katlac için destek ve gizlilik sayfaları.
 
 - Destek: https://cemre-tech.github.io/katlac-support/
 - Gizlilik: https://cemre-tech.github.io/katlac-support/privacy.html
